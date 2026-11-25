@@ -36,6 +36,7 @@ Building security tooling, AI memory systems, and low-level software.
 
 **Security:** Nmap, Wireshark, Burp Suite, Metasploit, Nuclei
 **AI:** RAG, MCP, Ollama, ChromaDB, LangGraph
+**Databases:** PostgreSQL, SQLite, Oracle PL/SQL, query tuning
 **Networking:** Cisco, VLANs, OSPF, BGP basics
 **Infra:** Proxmox, GitHub Actions
 
@@ -64,6 +65,14 @@ Building security tooling, AI memory systems, and low-level software.
 | ISC2 Certified in Cybersecurity (CC) | ![In progress](https://img.shields.io/badge/-In_progress-FF6B35?style=flat-square&logo=bookstack&logoColor=white) |
 | Cisco Junior Cybersecurity Analyst | ![In progress](https://img.shields.io/badge/-In_progress-FF6B35?style=flat-square&logo=bookstack&logoColor=white) |
 | Deloitte Cyber Job Simulation (Forage) | ![Completed](https://img.shields.io/badge/-Completed-00FF87?style=flat-square&logo=checkmarx&logoColor=black) |
+
+### Completed Courses (LinkedIn Learning)
+
+| Course | Completed | Focus |
+|---|---|---|
+| Oracle Database 19c: PL/SQL | Nov 22, 2026 | PL/SQL, Oracle Database |
+| Database Design Fundamentals | Nov 19, 2026 | Database design, data modeling |
+| Advanced SQL for Query Tuning and Performance Optimization | Nov 14, 2026 | SQL, query optimization |
 
 ---
 
