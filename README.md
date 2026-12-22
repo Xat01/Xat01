@@ -141,9 +141,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/drawer-stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/drawer-stats-light.svg" />
-  <img alt="Peek at Live GitHub Stats, Streak &amp; Activity Graph" src="./assets/drawer-stats-light.svg" width="800" />
+  <img alt="Peek at GitSkins Live Card, GitHub Stats &amp; Streak" src="./assets/drawer-stats-light.svg" width="800" />
 </picture>
 </summary>
+
+<p align="center">
+  <a href="https://github.com/Xat01">
+    <img src="https://www.gitskins.com/api/section/hero?username=xat01&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116644929%3Fv%3D4" alt="Xat01 GitSkins live neon hero card" width="820" />
+  </a>
+</p>
 
 <p align="center">
   <picture>
@@ -168,6 +174,12 @@
 </p>
 
 </details>
+
+<p align="center">
+  <a href="https://github.com/Xat01">
+    <img src="https://www.gitskins.com/api/section/social?username=xat01&amp;theme=neon&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116644929%3Fv%3D4" alt="Xat01 GitSkins social banner" width="840" />
+  </a>
+</p>
 
 <p align="center">
 <a href="https://github.com/Xat01">

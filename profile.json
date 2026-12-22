@@ -1,12 +1,18 @@
 {
   "name": "Srivatsa Avunoori",
   "username": "Xat01",
+  "avatarFile": "assets/avatar.png",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/116644929?v=4",
+  "gitskins": {
+    "heroUrl": "https://www.gitskins.com/api/section/hero?username=xat01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116644929%3Fv%3D4",
+    "socialUrl": "https://www.gitskins.com/api/section/social?username=xat01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F116644929%3Fv%3D4"
+  },
   "greeting": "Hey there, I'm",
   "tagline": "Cybersecurity student at UOWD · security tools & local AI.",
   "tickerLines": [
-    "Cybersecurity student at UOWD · building security tools & local AI",
-    "Crafting MEMORA, diffhound & practical open-source utilities",
-    "Always happy to chat security, AI infrastructure & internships"
+    "Cybersecurity student at UOWD · security tools & local AI",
+    "Crafting MEMORA, diffhound & practical open-source tools",
+    "Always happy to chat security, local AI & internships"
   ],
   "status": "Open to internships & collabs",
   "badges": [
@@ -151,7 +157,7 @@
   ],
   "drawers": {
     "toolkitLabel": "Explore Full Security, Networking & Coursework Drawer",
-    "statsLabel": "Peek at Live GitHub Stats, Streak & Activity Graph"
+    "statsLabel": "Peek at GitSkins Live Card, GitHub Stats & Streak"
   },
   "toolkitMatrix": [
     ["Security", "Nmap, Wireshark, Burp Suite, Metasploit, Nuclei"],

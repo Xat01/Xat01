@@ -10,6 +10,13 @@ const profilePath = join(rootDir, 'profile.json');
 const profile = JSON.parse(readFileSync(profilePath, 'utf8'));
 mkdirSync(assetsDir, { recursive: true });
 
+let avatarDataUri = null;
+if (profile.avatarFile) {
+  const avPath = join(rootDir, profile.avatarFile);
+  const avBuf = readFileSync(avPath);
+  avatarDataUri = `data:image/png;base64,${avBuf.toString('base64')}`;
+}
+
 const SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif";
 const MONO = "ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, monospace";
 
@@ -244,19 +251,40 @@ function buildHeroSvg(p) {
   }).join('');
 
   const greetText = profile.greeting || "Hey there, I'm";
-  const waveX = Math.round(32 + estimateTextWidth(greetText, 14) + 12);
+  const waveX = Math.round(122 + estimateTextWidth(greetText, 14) + 10);
 
   const lines = (profile.tickerLines && profile.tickerLines.length === 3)
     ? profile.tickerLines
     : [profile.tagline, 'Building thoughtful open-source projects', 'Always happy to chat & collaborate'];
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" fill="none" role="img" aria-label="${escapeXml(profile.name)} — ${escapeXml(profile.tagline)}">
+  const avatarMarkup = avatarDataUri
+    ? `<!-- Avatar with rotating pastel halo ring and live dot -->
+  <g>
+    <g class="halo-spin">
+      <circle cx="68" cy="106" r="39" fill="none" stroke="url(#avatarHalo-${p.name})" stroke-width="3.2" stroke-dasharray="14 6" stroke-linecap="round"/>
+    </g>
+    <circle cx="68" cy="106" r="35.5" fill="${p.card}" stroke="${p.card}" stroke-width="2.5"/>
+    <image x="34" y="72" width="68" height="68" href="${avatarDataUri}" xlink:href="${avatarDataUri}" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip-${p.name})"/>
+    <circle class="pulse-dot" cx="93" cy="131" r="6" fill="${mint.dot}" stroke="${p.card}" stroke-width="2.5"/>
+  </g>`
+    : '';
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="220" viewBox="0 0 840 220" fill="none" role="img" aria-label="${escapeXml(profile.name)} — ${escapeXml(profile.tagline)}">
   <defs>
     <linearGradient id="heroBg-${p.name}" x1="0" y1="0" x2="840" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="${p.heroA}"/>
       <stop offset="52%" stop-color="${p.heroB}"/>
       <stop offset="100%" stop-color="${p.heroC}"/>
     </linearGradient>
+    <linearGradient id="avatarHalo-${p.name}" x1="29" y1="67" x2="107" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${coral.dot}"/>
+      <stop offset="35%" stop-color="${amber.dot}"/>
+      <stop offset="70%" stop-color="${mint.dot}"/>
+      <stop offset="100%" stop-color="${lavender.dot}"/>
+    </linearGradient>
+    <clipPath id="avatarClip-${p.name}">
+      <circle cx="68" cy="106" r="34"/>
+    </clipPath>
     <radialGradient id="sunAura-${p.name}" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="${p.sunGlow}" stop-opacity="0.72"/>
       <stop offset="100%" stop-color="${p.sunGlow}" stop-opacity="0"/>
@@ -269,9 +297,13 @@ function buildHeroSvg(p) {
       <rect x="1" y="1" width="838" height="218" rx="18"/>
     </clipPath>
     <clipPath id="tickerClip-${p.name}">
-      <rect x="30" y="132" width="540" height="28"/>
+      <rect x="120" y="126" width="468" height="26"/>
     </clipPath>
     <style>
+      @keyframes spinHalo {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
       @keyframes wave {
         0%, 60%, 100% { transform: rotate(0deg); }
         12% { transform: rotate(18deg); }
@@ -310,6 +342,7 @@ function buildHeroSvg(p) {
         33.33% { opacity: 0; transform: translateY(-8px); }
         100% { opacity: 0; transform: translateY(-8px); }
       }
+      .halo-spin { transform-origin: 68px 106px; animation: spinHalo 16s linear infinite; }
       .wave-hand { transform-origin: 10px 14px; animation: wave 3.2s ease-in-out infinite; }
       .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
       .twinkle-a { transform-box: fill-box; transform-origin: center; animation: twinkle 3.1s ease-in-out infinite; }
@@ -323,7 +356,7 @@ function buildHeroSvg(p) {
       .ticker-2 { animation: tickerCycle 12s ease-in-out -8.6s infinite; }
       .ticker-3 { animation: tickerCycle 12s ease-in-out -4.6s infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .wave-hand, .pulse-dot, .twinkle-a, .twinkle-b, .twinkle-c, .float-scene, .cloud-a, .cloud-b, .sway-plant, .ticker-1, .ticker-2, .ticker-3 { animation: none !important; }
+        .halo-spin, .wave-hand, .pulse-dot, .twinkle-a, .twinkle-b, .twinkle-c, .float-scene, .cloud-a, .cloud-b, .sway-plant, .ticker-1, .ticker-2, .ticker-3 { animation: none !important; }
         .ticker-1 { opacity: 1 !important; transform: none !important; }
         .ticker-2, .ticker-3 { opacity: 0 !important; }
       }
@@ -389,14 +422,16 @@ function buildHeroSvg(p) {
 
   <!-- Status Pill -->
   <g>
-    <rect x="32" y="28" width="${statusWidth}" height="26" rx="13" fill="${mint.bg}" stroke="${mint.border}" stroke-width="1"/>
-    <circle class="pulse-dot" cx="46" cy="41" r="4" fill="${mint.dot}"/>
-    <text x="58" y="45" font-family="${SANS}" font-size="11.5" font-weight="600" fill="${mint.fg}">${escapeXml(profile.status)}</text>
+    <rect x="32" y="24" width="${statusWidth}" height="26" rx="13" fill="${mint.bg}" stroke="${mint.border}" stroke-width="1"/>
+    <circle class="pulse-dot" cx="46" cy="37" r="4" fill="${mint.dot}"/>
+    <text x="58" y="41" font-family="${SANS}" font-size="11.5" font-weight="600" fill="${mint.fg}">${escapeXml(profile.status)}</text>
   </g>
 
+  ${avatarMarkup}
+
   <!-- Greeting + Animated waving hand -->
-  <text x="32" y="84" font-family="${SANS}" font-size="14" font-weight="500" fill="${p.muted}">${escapeXml(greetText)}</text>
-  <g transform="translate(${waveX}, 67)">
+  <text x="122" y="81" font-family="${SANS}" font-size="14" font-weight="500" fill="${p.muted}">${escapeXml(greetText)}</text>
+  <g transform="translate(${waveX}, 64)">
     <g class="wave-hand">
       <rect x="4" y="6" width="11" height="10" rx="4.5" fill="#F6BE65"/>
       <rect x="4.5" y="1.5" width="2.7" height="7" rx="1.35" fill="#F6BE65"/>
@@ -408,13 +443,13 @@ function buildHeroSvg(p) {
   </g>
 
   <!-- Display Name -->
-  <text x="32" y="124" font-family="${SANS}" font-size="38" font-weight="800" letter-spacing="-0.8" fill="${p.ink}">${escapeXml(profile.name)}</text>
+  <text x="122" y="117" font-family="${SANS}" font-size="33" font-weight="800" letter-spacing="-0.7" fill="${p.ink}">${escapeXml(profile.name)}</text>
 
   <!-- Animated cycling 3-line ticker -->
   <g clip-path="url(#tickerClip-${p.name})">
-    <text class="ticker-1" x="32" y="150" font-family="${SANS}" font-size="14" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[0])}</text>
-    <text class="ticker-2" x="32" y="150" font-family="${SANS}" font-size="14" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[1])}</text>
-    <text class="ticker-3" x="32" y="150" font-family="${SANS}" font-size="14" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[2])}</text>
+    <text class="ticker-1" x="122" y="143" font-family="${SANS}" font-size="13.2" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[0])}</text>
+    <text class="ticker-2" x="122" y="143" font-family="${SANS}" font-size="13.2" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[1])}</text>
+    <text class="ticker-3" x="122" y="143" font-family="${SANS}" font-size="13.2" font-weight="400" fill="${p.inkSoft}">${escapeXml(lines[2])}</text>
   </g>
 
   <!-- Micro-badges -->
@@ -904,6 +939,30 @@ const courseBullets = (profile.courses || [])
   .join('\n');
 
 const username = profile.username || 'Xat01';
+const gsHeroUrl = profile.gitskins?.heroUrl || '';
+const gsSocialUrl = profile.gitskins?.socialUrl || '';
+
+const gsHeroBlock = gsHeroUrl
+  ? [
+      `<p align="center">`,
+      `  <a href="https://github.com/${username}">`,
+      `    <img src="${escapeXml(gsHeroUrl)}" alt="${username} GitSkins live neon hero card" width="820" />`,
+      `  </a>`,
+      `</p>`,
+      ``
+    ]
+  : [];
+
+const gsSocialBlock = gsSocialUrl
+  ? [
+      `<p align="center">`,
+      `  <a href="https://github.com/${username}">`,
+      `    <img src="${escapeXml(gsSocialUrl)}" alt="${username} GitSkins social banner" width="840" />`,
+      `  </a>`,
+      `</p>`,
+      ``
+    ]
+  : [];
 
 const readmeLines = [
   `<!--`,
@@ -972,6 +1031,7 @@ const readmeLines = [
   pictureTag('drawer-stats', 800, profile.drawers?.statsLabel || 'Peek at Live GitHub Stats'),
   `</summary>`,
   ``,
+  ...gsHeroBlock,
   `<p align="center">`,
   `  <picture>`,
   `    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=${username}&show_icons=true&hide_border=true&bg_color=171622&title_color=FAF7F2&text_color=C9C2BA&icon_color=6EE0AE" />`,
@@ -996,6 +1056,7 @@ const readmeLines = [
   ``,
   `</details>`,
   ``,
+  ...gsSocialBlock,
   `<p align="center">`,
   socials.map((s, idx) => linkedPicture(`social-${idx + 1}`, 200, `${s.label} — ${s.sublabel}`, s.url)).join('\n&nbsp;\n'),
   `</p>`,
