@@ -3,6 +3,11 @@
   "username": "Xat01",
   "greeting": "Hey there, I'm",
   "tagline": "Cybersecurity student at UOWD · security tools & local AI.",
+  "tickerLines": [
+    "Cybersecurity student at UOWD · building security tools & local AI",
+    "Crafting MEMORA, diffhound & practical open-source utilities",
+    "Always happy to chat security, AI infrastructure & internships"
+  ],
   "status": "Open to internships & collabs",
   "badges": [
     "@Xat01",
@@ -48,6 +53,34 @@
     { "name": "MCP & RAG", "accent": "lavender" },
     { "name": "Rust", "accent": "rose" }
   ],
+  "questsTitle": "Current Quests & Certifications",
+  "questsTag": "leveling up",
+  "quests": [
+    {
+      "name": "ISC2 Certified in Cybersecurity (CC)",
+      "status": "In Progress",
+      "progress": 72,
+      "accent": "mint"
+    },
+    {
+      "name": "Cisco Junior Cybersecurity Analyst",
+      "status": "In Progress",
+      "progress": 65,
+      "accent": "sky"
+    },
+    {
+      "name": "eBPF, Detection & Cloud Security",
+      "status": "Exploring",
+      "progress": 55,
+      "accent": "lavender"
+    },
+    {
+      "name": "Deloitte Cyber Job Simulation",
+      "status": "Completed",
+      "progress": 100,
+      "accent": "amber"
+    }
+  ],
   "projectsHeading": "Things I've Been Making",
   "projectsSub": "Click any card to explore",
   "projects": [
@@ -88,6 +121,51 @@
       "icon": "heart"
     }
   ],
+  "actionsHeading": "Interactive Corner",
+  "actionsSub": "Click a card to interact",
+  "actions": [
+    {
+      "title": "Sign My Guestbook",
+      "subtitle": "Drop a friendly hi in Issues",
+      "cta": "Write a note",
+      "url": "https://github.com/Xat01/Xat01/issues/new?title=Hi+Srivatsa!+%F0%9F%91%8B&body=Hey+Srivatsa!+Just+stopped+by+your+GitHub+profile+and+wanted+to+say+hi!",
+      "accent": "coral",
+      "icon": "chat"
+    },
+    {
+      "title": "Collab or Internship",
+      "subtitle": "Pitch an idea or opportunity",
+      "cta": "Start a chat",
+      "url": "https://github.com/Xat01/Xat01/issues/new?title=Collab+%2F+Internship+Idea+%E2%9C%A8&body=Hey+Srivatsa!+I%27d+love+to+connect+about...",
+      "accent": "mint",
+      "icon": "spark"
+    },
+    {
+      "title": "Explore Portfolio",
+      "subtitle": "Projects & notes at xat01.github.io",
+      "cta": "Open site",
+      "url": "https://xat01.github.io",
+      "accent": "lavender",
+      "icon": "globe"
+    }
+  ],
+  "drawers": {
+    "toolkitLabel": "Explore Full Security, Networking & Coursework Drawer",
+    "statsLabel": "Peek at Live GitHub Stats, Streak & Activity Graph"
+  },
+  "toolkitMatrix": [
+    ["Security", "Nmap, Wireshark, Burp Suite, Metasploit, Nuclei"],
+    ["Networking", "TCP/IP, Cisco, VLANs, OSPF, BGP fundamentals"],
+    ["Programming", "Python, C++, TypeScript, Bash, Rust (learning)"],
+    ["AI & Retrieval", "RAG, MCP, Ollama, ChromaDB, SQLite FTS5"],
+    ["Databases", "PostgreSQL, SQLite, Oracle PL/SQL"],
+    ["Infrastructure", "Linux, Docker, Proxmox, GitHub Actions, Cloudflare Workers"]
+  ],
+  "courses": [
+    "Oracle Database 19c: PL/SQL",
+    "Database Design Fundamentals",
+    "Advanced SQL for Query Tuning and Performance Optimization"
+  ],
   "socials": [
     {
       "label": "GitHub",
@@ -119,5 +197,6 @@
     }
   ],
   "footerTitle": "Thanks for stopping by! Hope something good happens to you today.",
-  "footerSub": "Open to internships, security collaborations, or a friendly chat anytime."
+  "footerSub": "Open to internships, security collaborations, or a friendly chat anytime.",
+  "footerUrl": "https://github.com/Xat01/Xat01/issues/new?title=Hi+Srivatsa!+%F0%9F%91%8B&body=Hey+Srivatsa!+Just+stopping+by+to+say+hello!"
 }

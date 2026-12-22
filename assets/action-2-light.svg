@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="96" viewBox="0 0 272 96" fill="none" role="img" aria-label="Collab or Internship — Pitch an idea or opportunity">
+  <defs>
+    <clipPath id="actClip-2-light">
+      <rect x="1" y="1" width="270" height="94" rx="15"/>
+    </clipPath>
+    <radialGradient id="actGlow-2-light" cx="100%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#39A978" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#39A978" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes nudgeArrow {
+        0%, 60%, 100% { transform: translateX(0px); }
+        30% { transform: translateX(3.5px); }
+      }
+      .nudge-arrow { animation: nudgeArrow 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .nudge-arrow { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="270" height="94" rx="15" fill="#FFFDF9" stroke="#E8DDD0" stroke-width="1.2"/>
+  <g clip-path="url(#actClip-2-light)">
+    <rect x="1" y="1" width="270" height="94" fill="url(#actGlow-2-light)"/>
+    <rect x="0" y="0" width="272" height="4" fill="#39A978"/>
+  </g>
+
+  <rect x="16" y="16" width="32" height="32" rx="10" fill="#E7F6EE" stroke="#BFE4D0" stroke-width="1"/>
+  <g transform="translate(23.50, 23.50) scale(0.7083)">
+        <path d="M12 3L14.2 9.4L20.5 11.5L14.2 13.8L12 20.5L9.8 13.8L3.5 11.5L9.8 9.4L12 3Z" fill="#237A55" opacity="0.24" stroke="#237A55" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="19" cy="5" r="1.4" fill="#237A55"/>
+      </g>
+  <text x="58" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#292524">Collab or Internship</text>
+  <text x="58" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="400" fill="#847A72">Pitch an idea or opportunity</text>
+
+  <line x1="16" y1="62" x2="256" y2="62" stroke="#EFE6DA" stroke-width="1"/>
+  <text x="16" y="81" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#237A55">Start a chat</text>
+  <g class="nudge-arrow" style="animation-delay:0.90s">
+    <text x="252" y="81" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#237A55">&#8594;</text>
+  </g>
+</svg>

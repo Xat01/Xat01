@@ -16,6 +16,9 @@
     <clipPath id="heroClip-light">
       <rect x="1" y="1" width="838" height="218" rx="18"/>
     </clipPath>
+    <clipPath id="tickerClip-light">
+      <rect x="30" y="132" width="540" height="28"/>
+    </clipPath>
     <style>
       @keyframes wave {
         0%, 60%, 100% { transform: rotate(0deg); }
@@ -36,9 +39,24 @@
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-5px); }
       }
+      @keyframes cloudDriftA {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(9px); }
+      }
+      @keyframes cloudDriftB {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-8px); }
+      }
       @keyframes swayLeaf {
         0%, 100% { transform: rotate(0deg); }
         50% { transform: rotate(3deg); }
+      }
+      @keyframes tickerCycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        5% { opacity: 1; transform: translateY(0px); }
+        28% { opacity: 1; transform: translateY(0px); }
+        33.33% { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; transform: translateY(-8px); }
       }
       .wave-hand { transform-origin: 10px 14px; animation: wave 3.2s ease-in-out infinite; }
       .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
@@ -46,9 +64,16 @@
       .twinkle-b { transform-box: fill-box; transform-origin: center; animation: twinkle 3.8s ease-in-out 0.9s infinite; }
       .twinkle-c { transform-box: fill-box; transform-origin: center; animation: twinkle 2.7s ease-in-out 1.4s infinite; }
       .float-scene { animation: floatSlow 5.2s ease-in-out infinite; }
+      .cloud-a { animation: cloudDriftA 7.5s ease-in-out infinite; }
+      .cloud-b { animation: cloudDriftB 8.2s ease-in-out infinite; }
       .sway-plant { transform-origin: 698px 142px; animation: swayLeaf 4.4s ease-in-out infinite; }
+      .ticker-1 { animation: tickerCycle 12s ease-in-out -0.6s infinite; }
+      .ticker-2 { animation: tickerCycle 12s ease-in-out -8.6s infinite; }
+      .ticker-3 { animation: tickerCycle 12s ease-in-out -4.6s infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .wave-hand, .pulse-dot, .twinkle-a, .twinkle-b, .twinkle-c, .float-scene, .sway-plant { animation: none !important; }
+        .wave-hand, .pulse-dot, .twinkle-a, .twinkle-b, .twinkle-c, .float-scene, .cloud-a, .cloud-b, .sway-plant, .ticker-1, .ticker-2, .ticker-3 { animation: none !important; }
+        .ticker-1 { opacity: 1 !important; transform: none !important; }
+        .ticker-2, .ticker-3 { opacity: 0 !important; }
       }
     </style>
   </defs>
@@ -65,22 +90,19 @@
       <circle cx="786" cy="198" r="1.5"/><circle cx="808" cy="198" r="1.5"/>
     </g>
 
-    <!-- Cozy right-side illustration: rising sun + soft clouds + potted sprout + twinkling sparkles -->
+    <!-- Cozy animated scene: rising sun, drifting clouds, potted sprout, twinkling sparkles -->
     <g class="float-scene">
       <circle cx="700" cy="108" r="82" fill="url(#sunAura-light)"/>
       <circle cx="700" cy="104" r="46" fill="#FFD27D" opacity="0.55"/>
       <circle cx="700" cy="104" r="34" fill="#FFD27D" opacity="0.88"/>
 
-      <!-- Soft cloud left -->
-      <g opacity="0.86">
+      <g class="cloud-a" opacity="0.86">
         <path d="M604 126C604 119.4 609.4 114 616 114C617.3 114 618.5 114.2 619.7 114.6C621.8 109.6 626.8 106 632.6 106C640.3 106 646.6 112.3 646.6 120C646.6 120.3 646.6 120.7 646.5 121H649C653.4 121 657 124.6 657 129C657 133.4 653.4 137 649 137H615C608.9 137 604 132.1 604 126Z" fill="#FFFFFF"/>
       </g>
-      <!-- Soft cloud right -->
-      <g opacity="0.78">
+      <g class="cloud-b" opacity="0.78">
         <path d="M744 82C744 77.6 747.6 74 752 74C753.2 74 754.3 74.3 755.3 74.7C757 71.3 760.5 69 764.5 69C770.2 69 774.8 73.6 774.8 79.3C774.8 79.5 774.8 79.8 774.7 80H777C780.3 80 783 82.7 783 86C783 89.3 780.3 92 777 92H752C747.6 92 744 88.4 744 84V82Z" fill="#FFFFFF"/>
       </g>
 
-      <!-- Twinkling sparkles -->
       <g class="twinkle-a">
         <path d="M626 58L628.6 65.4L636 68L628.6 70.6L626 78L623.4 70.6L616 68L623.4 65.4L626 58Z" fill="#E5A032"/>
       </g>
@@ -92,10 +114,8 @@
         <circle cx="748" cy="46" r="2.5" fill="#866CD1"/>
       </g>
 
-      <!-- Cozy horizon line -->
       <rect x="614" y="182" width="168" height="4" rx="2" fill="#E8DDD0" opacity="0.85"/>
 
-      <!-- Swaying sprout inside terracotta pot -->
       <g class="sway-plant">
         <path d="M698 144V104" stroke="#4EAB78" stroke-width="4.2" stroke-linecap="round"/>
         <path d="M698 124C684 124 672 114 672 100C686 100 698 110 698 124Z" fill="#7CCFA0"/>
@@ -104,11 +124,9 @@
         <path d="M698 115C707 110 714 103 718 96" stroke="#7CCFA0" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
       </g>
 
-      <!-- Terracotta pot -->
       <ellipse cx="698" cy="144" rx="24" ry="5" fill="#6D4C41"/>
       <path d="M674 146H722L716 182H680L674 146Z" fill="#E07A5F"/>
       <rect x="669" y="139" width="58" height="10" rx="5" fill="#C9654B"/>
-      <!-- Cute happy face on the pot -->
       <circle cx="690" cy="162" r="2.1" fill="#3B231D"/>
       <circle cx="706" cy="162" r="2.1" fill="#3B231D"/>
       <path d="M693.5 167.5C695.2 170 700.8 170 702.5 167.5" stroke="#3B231D" stroke-width="1.8" stroke-linecap="round"/>
@@ -124,7 +142,7 @@
     <text x="58" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#237A55">Open to internships &amp; collabs</text>
   </g>
 
-  <!-- Greeting + Animated waving vector hand -->
+  <!-- Greeting + Animated waving hand -->
   <text x="32" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#847A72">Hey there, I&apos;m</text>
   <g transform="translate(144, 67)">
     <g class="wave-hand">
@@ -140,8 +158,12 @@
   <!-- Display Name -->
   <text x="32" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#292524">Srivatsa Avunoori</text>
 
-  <!-- Tagline -->
-  <text x="32" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#57504A">Cybersecurity student at UOWD · security tools &amp; local AI.</text>
+  <!-- Animated cycling 3-line ticker -->
+  <g clip-path="url(#tickerClip-light)">
+    <text class="ticker-1" x="32" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#57504A">Cybersecurity student at UOWD · building security tools &amp; local AI</text>
+    <text class="ticker-2" x="32" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#57504A">Crafting MEMORA, diffhound &amp; practical open-source utilities</text>
+    <text class="ticker-3" x="32" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#57504A">Always happy to chat security, AI infrastructure &amp; internships</text>
+  </g>
 
   <!-- Micro-badges -->
   

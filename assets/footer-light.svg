@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="94" viewBox="0 0 840 94" fill="none" role="img" aria-label="Thanks for stopping by! Hope something good happens to you today.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="98" viewBox="0 0 840 98" fill="none" role="img" aria-label="Thanks for stopping by! Hope something good happens to you today.">
   <defs>
-    <linearGradient id="footBg-light" x1="0" y1="0" x2="840" y2="94" gradientUnits="userSpaceOnUse">
+    <linearGradient id="footBg-light" x1="0" y1="0" x2="840" y2="98" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFF6EE"/>
       <stop offset="50%" stop-color="#F2F0FF"/>
       <stop offset="100%" stop-color="#ECF9F3"/>
@@ -23,31 +23,35 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="838" height="92" rx="16" fill="url(#footBg-light)" stroke="#E8DDD0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="838" height="96" rx="16" fill="url(#footBg-light)" stroke="#E8DDD0" stroke-width="1.2"/>
 
   <!-- Left decorative sparkles and heart -->
   <g class="f-spark-a">
     <path d="M52 24L54.2 30.2L60.4 32.4L54.2 34.6L52 40.8L49.8 34.6L43.6 32.4L49.8 30.2L52 24Z" fill="#E5A032"/>
   </g>
   <g class="f-heart">
-    <g transform="translate(81.00, 45.00) scale(0.9167)">
+    <g transform="translate(79.00, 47.00) scale(0.9167)">
         <path d="M12 19.8C12 19.8 4.5 15 4.5 9.4C4.5 6.7 6.6 4.8 9 4.8C10.5 4.8 11.4 5.6 12 6.6C12.6 5.6 13.5 4.8 15 4.8C17.4 4.8 19.5 6.7 19.5 9.4C19.5 15 12 19.8 12 19.8Z" fill="#E8735A" opacity="0.25" stroke="#E8735A" stroke-width="1.8" stroke-linejoin="round"/>
       </g>
   </g>
-  <circle cx="122" cy="30" r="3" fill="#39A978" opacity="0.8"/>
+  <circle cx="118" cy="30" r="3" fill="#39A978" opacity="0.8"/>
 
   <!-- Center wholesome message -->
-  <text x="420" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#292524">Thanks for stopping by! Hope something good happens to you today.</text>
-  <text x="420" y="65" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57504A">Open to internships, security collaborations, or a friendly chat anytime.</text>
+  <text x="420" y="37" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#292524">Thanks for stopping by! Hope something good happens to you today.</text>
+  <text x="420" y="57" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#57504A">Open to internships, security collaborations, or a friendly chat anytime.</text>
+
+  <!-- Inviting Say hi CTA pill -->
+  <rect x="376" y="66" width="88" height="22" rx="11" fill="#FDECE7" stroke="#F5CFC6" stroke-width="1"/>
+  <text x="420" y="80.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#C95A42">Say hi &#8599;</text>
 
   <!-- Right decorative sparkles and heart -->
-  <circle cx="718" cy="64" r="3" fill="#866CD1" opacity="0.8"/>
+  <circle cx="722" cy="66" r="3" fill="#866CD1" opacity="0.8"/>
   <g class="f-heart">
-    <g transform="translate(738.00, 24.00) scale(0.8333)">
+    <g transform="translate(740.00, 24.00) scale(0.8333)">
         <path d="M12 19.8C12 19.8 4.5 15 4.5 9.4C4.5 6.7 6.6 4.8 9 4.8C10.5 4.8 11.4 5.6 12 6.6C12.6 5.6 13.5 4.8 15 4.8C17.4 4.8 19.5 6.7 19.5 9.4C19.5 15 12 19.8 12 19.8Z" fill="#39A978" opacity="0.25" stroke="#39A978" stroke-width="1.8" stroke-linejoin="round"/>
       </g>
   </g>
   <g class="f-spark-b">
-    <path d="M788 50L790.2 56.2L796.4 58.4L790.2 60.6L788 66.8L785.8 60.6L779.6 58.4L785.8 56.2L788 50Z" fill="#E8735A"/>
+    <path d="M788 52L790.2 58.2L796.4 60.4L790.2 62.6L788 68.8L785.8 62.6L779.6 60.4L785.8 58.2L788 52Z" fill="#E8735A"/>
   </g>
 </svg>

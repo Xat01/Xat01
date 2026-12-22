@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="96" viewBox="0 0 272 96" fill="none" role="img" aria-label="Explore Portfolio — Projects &amp; notes at xat01.github.io">
+  <defs>
+    <clipPath id="actClip-3-dark">
+      <rect x="1" y="1" width="270" height="94" rx="15"/>
+    </clipPath>
+    <radialGradient id="actGlow-3-dark" cx="100%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#A38BF5" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#A38BF5" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes nudgeArrow {
+        0%, 60%, 100% { transform: translateX(0px); }
+        30% { transform: translateX(3.5px); }
+      }
+      .nudge-arrow { animation: nudgeArrow 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .nudge-arrow { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="270" height="94" rx="15" fill="#171622" stroke="#2E2B42" stroke-width="1.2"/>
+  <g clip-path="url(#actClip-3-dark)">
+    <rect x="1" y="1" width="270" height="94" fill="url(#actGlow-3-dark)"/>
+    <rect x="0" y="0" width="272" height="4" fill="#A38BF5"/>
+  </g>
+
+  <rect x="16" y="16" width="32" height="32" rx="10" fill="#231E36" stroke="#3E3561" stroke-width="1"/>
+  <g transform="translate(23.50, 23.50) scale(0.7083)">
+        <circle cx="12" cy="12" r="8.2" fill="#BBA6FF" opacity="0.16" stroke="#BBA6FF" stroke-width="1.8"/>
+        <ellipse cx="12" cy="12" rx="3.8" ry="8.2" stroke="#BBA6FF" stroke-width="1.6"/>
+        <path d="M4.2 12H19.8" stroke="#BBA6FF" stroke-width="1.6"/>
+        <path d="M5.5 8.2H18.5" stroke="#BBA6FF" stroke-width="1.3" opacity="0.7"/>
+        <path d="M5.5 15.8H18.5" stroke="#BBA6FF" stroke-width="1.3" opacity="0.7"/>
+      </g>
+  <text x="58" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FAF7F2">Explore Portfolio</text>
+  <text x="58" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" font-weight="400" fill="#928AA1">Projects &amp; notes at xat01.github.io</text>
+
+  <line x1="16" y1="62" x2="256" y2="62" stroke="#252336" stroke-width="1"/>
+  <text x="16" y="81" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#BBA6FF">Open site</text>
+  <g class="nudge-arrow" style="animation-delay:1.35s">
+    <text x="252" y="81" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#BBA6FF">&#8594;</text>
+  </g>
+</svg>

@@ -12,22 +12,18 @@
   <rect x="1" y="1" width="410" height="150" rx="16" fill="#171622" stroke="#2E2B42" stroke-width="1.2"/>
   <g clip-path="url(#projClip-4-dark)">
     <rect x="1" y="1" width="410" height="150" fill="url(#projGlow-4-dark)"/>
-    <!-- Colored top accent bar -->
     <rect x="0" y="0" width="412" height="4.5" fill="#A38BF5"/>
   </g>
 
-  <!-- Icon badge + repo name -->
   <rect x="22" y="20" width="34" height="34" rx="11" fill="#231E36" stroke="#3E3561" stroke-width="1"/>
   <g transform="translate(30.00, 28.00) scale(0.7500)">
         <path d="M12 19.8C12 19.8 4.5 15 4.5 9.4C4.5 6.7 6.6 4.8 9 4.8C10.5 4.8 11.4 5.6 12 6.6C12.6 5.6 13.5 4.8 15 4.8C17.4 4.8 19.5 6.7 19.5 9.4C19.5 15 12 19.8 12 19.8Z" fill="#BBA6FF" opacity="0.25" stroke="#BBA6FF" stroke-width="1.8" stroke-linejoin="round"/>
       </g>
   <text x="66" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FAF7F2">pulseSoc</text>
 
-  <!-- Tag pill -->
   <rect x="324" y="26" width="66" height="22" rx="11" fill="#231E36" stroke="#3E3561" stroke-width="1"/>
   <text x="357" y="40.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#BBA6FF">Active</text>
 
-  <!-- Description -->
   <text x="22" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#C9C2BA">Async Python TCP scanner outputting clean JSON</text>
   <text x="22" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#C9C2BA">for authorized network testing.</text>
 

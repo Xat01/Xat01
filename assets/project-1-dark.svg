@@ -12,11 +12,9 @@
   <rect x="1" y="1" width="410" height="150" rx="16" fill="#171622" stroke="#2E2B42" stroke-width="1.2"/>
   <g clip-path="url(#projClip-1-dark)">
     <rect x="1" y="1" width="410" height="150" fill="url(#projGlow-1-dark)"/>
-    <!-- Colored top accent bar -->
     <rect x="0" y="0" width="412" height="4.5" fill="#FF8A70"/>
   </g>
 
-  <!-- Icon badge + repo name -->
   <rect x="22" y="20" width="34" height="34" rx="11" fill="#301F20" stroke="#543232" stroke-width="1"/>
   <g transform="translate(30.00, 28.00) scale(0.7500)">
         <path d="M12 3L14.2 9.4L20.5 11.5L14.2 13.8L12 20.5L9.8 13.8L3.5 11.5L9.8 9.4L12 3Z" fill="#FF9E87" opacity="0.24" stroke="#FF9E87" stroke-width="1.8" stroke-linejoin="round"/>
@@ -24,11 +22,9 @@
       </g>
   <text x="66" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#FAF7F2">MEMORA</text>
 
-  <!-- Tag pill -->
   <rect x="324" y="26" width="66" height="22" rx="11" fill="#301F20" stroke="#543232" stroke-width="1"/>
   <text x="357" y="40.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FF9E87">Building</text>
 
-  <!-- Description -->
   <text x="22" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#C9C2BA">Local-first searchable memory for AI</text>
   <text x="22" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#C9C2BA">assistants over MCP with hybrid retrieval.</text>
 
