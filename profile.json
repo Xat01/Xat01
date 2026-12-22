@@ -1,0 +1,123 @@
+{
+  "name": "Srivatsa Avunoori",
+  "username": "Xat01",
+  "greeting": "Hey there, I'm",
+  "tagline": "Cybersecurity student at UOWD · security tools & local AI.",
+  "status": "Open to internships & collabs",
+  "badges": [
+    "@Xat01",
+    "Dubai · UOWD",
+    "Security & Local AI"
+  ],
+  "aboutTitle": "A Little About Me",
+  "aboutTag": "currently",
+  "aboutItems": [
+    {
+      "icon": "sprout",
+      "accent": "mint",
+      "text": "CS & Cybersecurity student at UOWD in Dubai"
+    },
+    {
+      "icon": "spark",
+      "accent": "coral",
+      "text": "Building MEMORA, diffhound & security tools"
+    },
+    {
+      "icon": "chat",
+      "accent": "sky",
+      "text": "Learning eBPF, detection & cloud security"
+    },
+    {
+      "icon": "cup",
+      "accent": "amber",
+      "text": "Always happy to chat, collab & learn together"
+    }
+  ],
+  "stackTitle": "Tools I Love Building With",
+  "stackTag": "toolbox",
+  "stackFooter": "Always learning — tools are just paintbrushes.",
+  "stack": [
+    { "name": "Python", "accent": "amber" },
+    { "name": "C++", "accent": "coral" },
+    { "name": "TypeScript", "accent": "sky" },
+    { "name": "Bash", "accent": "mint" },
+    { "name": "Linux", "accent": "amber" },
+    { "name": "Docker", "accent": "sky" },
+    { "name": "PostgreSQL", "accent": "lavender" },
+    { "name": "SQLite", "accent": "mint" },
+    { "name": "MCP & RAG", "accent": "lavender" },
+    { "name": "Rust", "accent": "rose" }
+  ],
+  "projectsHeading": "Things I've Been Making",
+  "projectsSub": "Click any card to explore",
+  "projects": [
+    {
+      "name": "MEMORA",
+      "url": "https://github.com/Xat01/MEMORA",
+      "description": "Local-first searchable memory for AI assistants over MCP with hybrid retrieval.",
+      "language": "Python",
+      "tag": "Building",
+      "accent": "coral",
+      "icon": "spark"
+    },
+    {
+      "name": "diffhound",
+      "url": "https://github.com/Xat01/diffhound",
+      "description": "Free open-source AI code reviewer: local CLI, GitHub Action & Cloudflare Worker.",
+      "language": "TypeScript",
+      "tag": "Open Source",
+      "accent": "mint",
+      "icon": "sprout"
+    },
+    {
+      "name": "AegisVault",
+      "url": "https://github.com/Xat01/AegisVault",
+      "description": "Secure C++20 CLI file vault with Argon2id auth, OpenSSL, and SHA-256 integrity.",
+      "language": "C++20",
+      "tag": "Complete",
+      "accent": "amber",
+      "icon": "cup"
+    },
+    {
+      "name": "pulseSoc",
+      "url": "https://github.com/Xat01/pulseSoc",
+      "description": "Async Python TCP scanner outputting clean JSON for authorized network testing.",
+      "language": "Python",
+      "tag": "Active",
+      "accent": "lavender",
+      "icon": "heart"
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "sublabel": "@Xat01",
+      "url": "https://github.com/Xat01",
+      "accent": "lavender",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "sublabel": "xat01.github.io",
+      "url": "https://xat01.github.io",
+      "accent": "mint",
+      "icon": "globe"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "Srivatsa Avunoori",
+      "url": "https://linkedin.com/in/srivatsa-avunoori-b6a605353",
+      "accent": "sky",
+      "icon": "link"
+    },
+    {
+      "label": "Say Hello",
+      "sublabel": "Drop me an email",
+      "url": "mailto:avunoori.srivatsa0123@gmail.com",
+      "accent": "coral",
+      "icon": "mail"
+    }
+  ],
+  "footerTitle": "Thanks for stopping by! Hope something good happens to you today.",
+  "footerSub": "Open to internships, security collaborations, or a friendly chat anytime."
+}

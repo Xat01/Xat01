@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" fill="none" role="img" aria-label="A Little About Me and Tools I Love Building With">
+  <!-- Left Card: About -->
+  <rect x="1" y="1" width="412" height="242" rx="16" fill="#171622" stroke="#2E2B42" stroke-width="1.2"/>
+  <text x="24" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#FAF7F2">A Little About Me</text>
+  <rect x="323" y="22" width="66" height="22" rx="11" fill="#152924" stroke="#264A40" stroke-width="1"/>
+  <text x="356" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6EE0AE">currently</text>
+  <line x1="24" y1="53" x2="389" y2="53" stroke="#252336" stroke-width="1"/>
+  
+      <g>
+        <rect x="24" y="66" width="32" height="32" rx="10" fill="#152924" stroke="#264A40" stroke-width="1"/>
+        <g transform="translate(31.50, 73.50) scale(0.7083)">
+        <path d="M12 21V11" stroke="#6EE0AE" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 13C12 8.5 8.5 6 4.5 6C4.5 10.5 7.5 13 12 13Z" fill="#6EE0AE" opacity="0.22" stroke="#6EE0AE" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M12 11C12 6.8 15.2 4.5 19.5 4.5C19.5 8.8 16.5 11 12 11Z" fill="#6EE0AE" opacity="0.22" stroke="#6EE0AE" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M7.5 21H16.5" stroke="#6EE0AE" stroke-width="2" stroke-linecap="round"/>
+      </g>
+        <text x="68" y="86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9C2BA">CS &amp; Cybersecurity student at UOWD in Dubai</text>
+      </g>
+      <g>
+        <rect x="24" y="107" width="32" height="32" rx="10" fill="#301F20" stroke="#543232" stroke-width="1"/>
+        <g transform="translate(31.50, 114.50) scale(0.7083)">
+        <path d="M12 3L14.2 9.4L20.5 11.5L14.2 13.8L12 20.5L9.8 13.8L3.5 11.5L9.8 9.4L12 3Z" fill="#FF9E87" opacity="0.24" stroke="#FF9E87" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="19" cy="5" r="1.4" fill="#FF9E87"/>
+      </g>
+        <text x="68" y="127" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9C2BA">Building MEMORA, diffhound &amp; security tools</text>
+      </g>
+      <g>
+        <rect x="24" y="148" width="32" height="32" rx="10" fill="#162535" stroke="#27435E" stroke-width="1"/>
+        <g transform="translate(31.50, 155.50) scale(0.7083)">
+        <path d="M5 6.5C5 5.4 5.9 4.5 7 4.5H17C18.1 4.5 19 5.4 19 6.5V14C19 15.1 18.1 16 17 16H11L6.5 19.5V16H7C5.9 16 5 15.1 5 14V6.5Z" fill="#7CC8FA" opacity="0.2" stroke="#7CC8FA" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="9.2" cy="10.3" r="1.15" fill="#7CC8FA"/>
+        <circle cx="12" cy="10.3" r="1.15" fill="#7CC8FA"/>
+        <circle cx="14.8" cy="10.3" r="1.15" fill="#7CC8FA"/>
+      </g>
+        <text x="68" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9C2BA">Learning eBPF, detection &amp; cloud security</text>
+      </g>
+      <g>
+        <rect x="24" y="189" width="32" height="32" rx="10" fill="#2B2318" stroke="#4F3D22" stroke-width="1"/>
+        <g transform="translate(31.50, 196.50) scale(0.7083)">
+        <path d="M5 9.5H16V15C16 17.8 13.8 20 11 20H10C7.2 20 5 17.8 5 15V9.5Z" fill="#F7C66E" opacity="0.2" stroke="#F7C66E" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M16 11H18C19.4 11 20.5 12.1 20.5 13.5C20.5 14.9 19.4 16 18 16H16" stroke="#F7C66E" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M8.5 6.5C8.5 5.5 9.2 5 9.2 4" stroke="#F7C66E" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M12.5 6.5C12.5 5.5 13.2 5 13.2 4" stroke="#F7C66E" stroke-width="1.7" stroke-linecap="round"/>
+      </g>
+        <text x="68" y="209" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9C2BA">Always happy to chat, collab &amp; learn together</text>
+      </g>
+
+  <!-- Right Card: Tech Stack -->
+  <rect x="427" y="1" width="412" height="242" rx="16" fill="#171622" stroke="#2E2B42" stroke-width="1.2"/>
+  <text x="451" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#FAF7F2">Tools I Love Building With</text>
+  <rect x="760" y="22" width="55" height="22" rx="11" fill="#301F20" stroke="#543232" stroke-width="1"/>
+  <text x="787.5" y="36.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FF9E87">toolbox</text>
+  <line x1="451" y1="53" x2="815" y2="53" stroke="#252336" stroke-width="1"/>
+  
+      <g>
+        <rect x="451" y="66" width="71" height="30" rx="15" fill="#2B2318" stroke="#4F3D22" stroke-width="1"/>
+        <circle cx="464" cy="81" r="3.4" fill="#F4B94E"/>
+        <text x="473" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F7C66E">Python</text>
+      </g>
+      <g>
+        <rect x="530" y="66" width="54" height="30" rx="15" fill="#301F20" stroke="#543232" stroke-width="1"/>
+        <circle cx="543" cy="81" r="3.4" fill="#FF8A70"/>
+        <text x="552" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#FF9E87">C++</text>
+      </g>
+      <g>
+        <rect x="592" y="66" width="97" height="30" rx="15" fill="#162535" stroke="#27435E" stroke-width="1"/>
+        <circle cx="605" cy="81" r="3.4" fill="#5AB4F0"/>
+        <text x="614" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#7CC8FA">TypeScript</text>
+      </g>
+      <g>
+        <rect x="697" y="66" width="61" height="30" rx="15" fill="#152924" stroke="#264A40" stroke-width="1"/>
+        <circle cx="710" cy="81" r="3.4" fill="#4FD19A"/>
+        <text x="719" y="85" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#6EE0AE">Bash</text>
+      </g>
+      <g>
+        <rect x="451" y="106" width="65" height="30" rx="15" fill="#2B2318" stroke="#4F3D22" stroke-width="1"/>
+        <circle cx="464" cy="121" r="3.4" fill="#F4B94E"/>
+        <text x="473" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#F7C66E">Linux</text>
+      </g>
+      <g>
+        <rect x="524" y="106" width="74" height="30" rx="15" fill="#162535" stroke="#27435E" stroke-width="1"/>
+        <circle cx="537" cy="121" r="3.4" fill="#5AB4F0"/>
+        <text x="546" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#7CC8FA">Docker</text>
+      </g>
+      <g>
+        <rect x="606" y="106" width="102" height="30" rx="15" fill="#231E36" stroke="#3E3561" stroke-width="1"/>
+        <circle cx="619" cy="121" r="3.4" fill="#A38BF5"/>
+        <text x="628" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#BBA6FF">PostgreSQL</text>
+      </g>
+      <g>
+        <rect x="716" y="106" width="71" height="30" rx="15" fill="#152924" stroke="#264A40" stroke-width="1"/>
+        <circle cx="729" cy="121" r="3.4" fill="#4FD19A"/>
+        <text x="738" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#6EE0AE">SQLite</text>
+      </g>
+      <g>
+        <rect x="451" y="146" width="100" height="30" rx="15" fill="#231E36" stroke="#3E3561" stroke-width="1"/>
+        <circle cx="464" cy="161" r="3.4" fill="#A38BF5"/>
+        <text x="473" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#BBA6FF">MCP &amp; RAG</text>
+      </g>
+      <g>
+        <rect x="559" y="146" width="58" height="30" rx="15" fill="#2E1C28" stroke="#522E45" stroke-width="1"/>
+        <circle cx="572" cy="161" r="3.4" fill="#F07EAA"/>
+        <text x="581" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#FA9ABE">Rust</text>
+      </g>
+  <line x1="451" y1="198" x2="815" y2="198" stroke="#252336" stroke-width="1"/>
+  <circle cx="457" cy="218" r="3" fill="#F4B94E"/>
+  <text x="468" y="222" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-style="italic" fill="#928AA1">Always learning — tools are just paintbrushes.</text>
+</svg>
